@@ -1,0 +1,52 @@
+.App {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+/* Bulb shape */
+.bulb {
+  position: relative;
+  width: 80px;
+  height: 100px;
+  margin: 20px auto;
+  background: gray;
+  border-radius: 50% 50% 45% 45%;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+/* Glow effect */
+.bulb.on {
+  background: yellow;
+  box-shadow: 0 0 40px 10px yellow;
+}
+
+.bulb.off {
+  background: #444;
+  box-shadow: none;
+}
+
+/* Base of the bulb */
+.bulb-base {
+  position: absolute;
+  bottom: -25px;
+  left: 20%;
+  width: 60%;
+  height: 25px;
+  background: #555;
+  border-radius: 5px;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: gray;
+}
